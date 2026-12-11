@@ -1,0 +1,12 @@
+diff --git a/xtask/src/local.rs b/xtask/src/local.rs
+index 14304ca..ad6f164 100644
+--- a/xtask/src/local.rs
++++ b/xtask/src/local.rs
+@@ -36,6 +36,7 @@ const APPS: &[(&str, &str)] = &[
+     ("texturecraft", "TextureCraft"),
+     ("materialcraft", "MaterialCraft"),
+     ("anicraft", "AniCraft"),
++    ("intentcraft", "IntentCraft"),
+ ];
+ 
+ const DEFAULT_PORT: u16 = 8787;

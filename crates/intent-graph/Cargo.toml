@@ -1,0 +1,11 @@
+[package]
+name = "intent-graph"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+intent-core = { path = "../intent-core" }
+
+[lints]
+workspace = true
